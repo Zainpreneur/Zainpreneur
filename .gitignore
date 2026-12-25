@@ -27,6 +27,16 @@ logs
 *.log
 pnpm-debug.log*
 
+# Build output
+.next/
+
+# SQLite database
+dev.db
+prisma/dev.db
+
+# Lockfile (npm was used for migration; pnpm-lock.yaml is canonical)
+package-lock.json
+
 # Turbo
 .turbo
 
